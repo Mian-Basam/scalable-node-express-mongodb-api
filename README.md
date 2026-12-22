@@ -12,6 +12,7 @@
 ## Table of Contents
 
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [Why Layered Architecture?](#why-layered-architecture)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
@@ -28,6 +29,17 @@
 ## Overview
 
 Most beginner Express apps put database calls straight into route handlers, which quickly becomes hard to maintain. This project shows a **scalable folder structure** in which each layer has one responsibility, so features are easy to add, test and refactor.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/create-user.png" alt="Starting the scalable Node.js API and creating a user" width="100%"><br><sub>Startup and <code>POST /api/users</code> (<code>201</code>)</sub></td>
+    <td width="50%" align="center"><img src="screenshots/list-and-errors.png" alt="Listing users and centralized error handler response" width="100%"><br><sub><code>GET /api/users</code> and a validation error from the error middleware</sub></td>
+  </tr>
+</table>
+
+> Real requests and responses, captured against a local MongoDB instance.
 
 ## Why Layered Architecture?
 
